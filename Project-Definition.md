@@ -13,8 +13,8 @@ Good user experience would be a simple and visually intriguing design that attra
 Having a menu in a PFD that the user has to download to view. Having unnecessary information and a cluttered design that is not visually appealing. Having too much redundant content, too many images, 
 
 ### 4. Describe the user(s) of, and also how they are **_using_** -- this project?
-
+Someone going to this site maybe looking it up on their computer before going out to dinner with friends/family. Maybe they have never had sushi before so they want to look at the menu beforehand to see what kind of options they have, prices, and directions to the restaurant. 
 
 
 ### 5. What solutions may exist to improve the overall User Experience (UX)? Reference
-
+Having a clickable phone and email link so they user can quickly get in contact with the restaurant from their phone without having to write anything down. Showing the menu and prices so they are easily accessible and easy to read. A simple and clean design will also help with the overall user experience and user interaction with the site. 
